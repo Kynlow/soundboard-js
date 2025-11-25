@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html>
+	<head>
+		<meta charset="utf-8" />
+		<meta name="viewport" content="width=device-width" />
+		<link rel="stylesheet" href="styles.css" />
+		<title>soundboard</title>
+	</head>
+	<body>
+		<main>
+			<div></div>
+		</main>
+		<script>
+			const $main = document.querySelector("main");
+
+			const $btn1 = document.createElement("button");
+			$main.appendChild($btn1);
+			$btn1.classList.add("btn");
+
+			const $btn2 = document.createElement("button");
+			$main.appendChild($btn2);
+			$btn2.classList.add("btn");
+
+			const $btn3 = document.createElement("button");
+			$main.appendChild($btn3);
+			$btn3.classList.add("btn");
+
+			const $btn4 = document.createElement("button");
+			$main.appendChild($btn4);
+			$btn4.classList.add("btn");
+
+			$btn1.addEventListener("click", () => {
+				const audio = new Audio("assets/la-cb12-svp-anyme.mp3");
+				audio.play();
+			});
+
+			$btn2.addEventListener("click", () => {
+				const audio = new Audio("assets/1994-nokia-ringtone.mp3");
+				audio.play();
+			});
+
+			$btn3.addEventListener("click", () => {
+				const $div = document.querySelector("div");
+				$div.classList.add("white");
+				const audio = new Audio("assets/flashbang-gah-dayum.mp3");
+				audio.play();
+			});
+
+			$btn4.addEventListener("click", () => {
+				const audio = new Audio("assets/pew_pew-dknight.mp3");
+				audio.play();
+			});
+		</script>
+	</body>
+</html>
